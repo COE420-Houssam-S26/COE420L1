@@ -11,6 +11,8 @@ public class mypackage
 	}
 	public static void main(string[] args)
 	{
-		myMethid();
+		myMethod();
+		system.out.println("feature B");
 	}
+	
 }
